@@ -18,7 +18,7 @@
             "open_issues": 5,
             "owner": "asciinema",
             "repo": "agg",
-            "stars": 1753,
+            "stars": 1754,
             "topics": [
               "asciinema",
               "gif",
@@ -44,7 +44,7 @@
             "open_issues": 181,
             "owner": "charmbracelet",
             "repo": "vhs",
-            "stars": 21440,
+            "stars": 21454,
             "topics": [
               "ascii",
               "cli",
@@ -381,10 +381,10 @@
             "language": "C",
             "license": "GPL-2.0",
             "last_commit": "2026-11-24T09:35:39Z",
-            "open_issues": 462,
+            "open_issues": 463,
             "owner": "util-linux",
             "repo": "util-linux",
-            "stars": 3263,
+            "stars": 3264,
             "topics": []
           },
           "title": "script",
@@ -395,7 +395,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:36:35.765Z",
+    "last_updated": "2026-11-29T22:53:55.219Z",
     "original_repository_info": {
       "archived": false,
       "description": "🎥 Curated list of outstanding terminal recording tools to enhance your CLI demonstrations and tutorials.",

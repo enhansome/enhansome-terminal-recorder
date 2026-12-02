@@ -40,11 +40,11 @@
             "id": 515619101,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-30T16:48:18Z",
-            "open_issues": 181,
+            "last_commit": "2026-12-02T11:10:04Z",
+            "open_issues": 183,
             "owner": "charmbracelet",
             "repo": "vhs",
-            "stars": 21471,
+            "stars": 21492,
             "topics": [
               "ascii",
               "cli",
@@ -74,7 +74,7 @@
             "open_issues": 107,
             "owner": "faressoft",
             "repo": "terminalizer",
-            "stars": 16170,
+            "stars": 16169,
             "topics": [
               "animated",
               "bash",
@@ -157,7 +157,7 @@
             "open_issues": 30,
             "owner": "sassman",
             "repo": "t-rec-rs",
-            "stars": 1258,
+            "stars": 1259,
             "topics": [
               "chrome",
               "command-line-tool",
@@ -194,7 +194,7 @@
             "open_issues": 12,
             "owner": "nbedos",
             "repo": "termtosvg",
-            "stars": 9749,
+            "stars": 9750,
             "topics": [
               "animation",
               "cli",
@@ -380,8 +380,8 @@
             "id": 2339555,
             "language": "C",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-30T15:43:46Z",
-            "open_issues": 443,
+            "last_commit": "2026-12-01T16:46:50Z",
+            "open_issues": 435,
             "owner": "util-linux",
             "repo": "util-linux",
             "stars": 3268,
@@ -395,7 +395,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T07:17:18.666Z",
+    "last_updated": "2026-12-02T14:07:53.274Z",
     "original_repository_info": {
       "archived": false,
       "description": "🎥 Curated list of outstanding terminal recording tools to enhance your CLI demonstrations and tutorials.",

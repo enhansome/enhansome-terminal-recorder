@@ -15,10 +15,10 @@
             "language": "Rust",
             "license": "GPL-3.0",
             "last_commit": "2026-10-27T10:32:23Z",
-            "open_issues": 5,
+            "open_issues": 15,
             "owner": "asciinema",
             "repo": "agg",
-            "stars": 1756,
+            "stars": 1773,
             "topics": [
               "asciinema",
               "gif",
@@ -40,11 +40,11 @@
             "id": 515619101,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-12-02T11:10:04Z",
-            "open_issues": 183,
+            "last_commit": "2026-12-16T07:37:37Z",
+            "open_issues": 187,
             "owner": "charmbracelet",
             "repo": "vhs",
-            "stars": 21492,
+            "stars": 21727,
             "topics": [
               "ascii",
               "cli",
@@ -74,7 +74,7 @@
             "open_issues": 107,
             "owner": "faressoft",
             "repo": "terminalizer",
-            "stars": 16169,
+            "stars": 16170,
             "topics": [
               "animated",
               "bash",
@@ -116,7 +116,7 @@
             "open_issues": 22,
             "owner": "orhun",
             "repo": "menyoki",
-            "stars": 675,
+            "stars": 677,
             "topics": [
               "animated-png",
               "animation",
@@ -157,7 +157,7 @@
             "open_issues": 30,
             "owner": "sassman",
             "repo": "t-rec-rs",
-            "stars": 1259,
+            "stars": 1265,
             "topics": [
               "chrome",
               "command-line-tool",
@@ -194,7 +194,7 @@
             "open_issues": 12,
             "owner": "nbedos",
             "repo": "termtosvg",
-            "stars": 9750,
+            "stars": 9752,
             "topics": [
               "animation",
               "cli",
@@ -224,7 +224,7 @@
             "open_issues": 17,
             "owner": "icholy",
             "repo": "ttygif",
-            "stars": 4013,
+            "stars": 4012,
             "topics": [
               "gifs",
               "terminal"
@@ -314,7 +314,7 @@
             "open_issues": 0,
             "owner": "getsavvyinc",
             "repo": "savvy-cli",
-            "stars": 466,
+            "stars": 465,
             "topics": [
               "ai",
               "automation",
@@ -380,22 +380,105 @@
             "id": 2339555,
             "language": "C",
             "license": "GPL-2.0",
-            "last_commit": "2026-12-01T16:46:50Z",
-            "open_issues": 435,
+            "last_commit": "2026-12-22T11:07:50Z",
+            "open_issues": 484,
             "owner": "util-linux",
             "repo": "util-linux",
-            "stars": 3268,
+            "stars": 3285,
             "topics": []
           },
           "title": "script",
           "first_seen": "2026-08-29T00:42:03.813Z"
+        },
+        {
+          "children": [],
+          "description": "Terminal session recorder, player (web & terminal) and editor. Features: command navigation, in-player search, annotations, audio, images, Markdown & GIF export.",
+          "node_type": "item",
+          "repo_info": {
+            "archived": false,
+            "description": "Terminal session recorder, editor and player. Record shell sessions as searchable, copyable text, not video: a few KB, sharp at any size, jump to any command, with annotations and audio support.",
+            "homepage": "https://trecs.run",
+            "id": 1368966479,
+            "language": "Go",
+            "license": "AGPL-3.0",
+            "last_commit": "2026-11-25T19:55:20Z",
+            "open_issues": 0,
+            "owner": "solworktech",
+            "repo": "trecs",
+            "stars": 4,
+            "topics": [
+              "annotation-tool",
+              "ascii",
+              "audio",
+              "cast",
+              "developer-tools",
+              "documentation",
+              "editor",
+              "gif-generator",
+              "gif-recorder",
+              "in-player-search",
+              "markdown-export",
+              "postmortem",
+              "recording",
+              "screencast",
+              "session-recording",
+              "shell",
+              "terminal",
+              "terminal-recorder",
+              "tutorials",
+              "video-alternative"
+            ]
+          },
+          "title": "trecs",
+          "first_seen": "2027-01-01T22:26:48.118Z"
+        },
+        {
+          "children": [],
+          "description": "Your coding agent (Claude Code, Cursor or Codex) records a narrated demo video of your CLI: it runs the commands in a recorded terminal, and tday.com adds the voiceover, captions and title cards. A hosted service with a free plan; the agent plugin is MIT.",
+          "node_type": "item",
+          "repo_info": {
+            "archived": false,
+            "description": "tday's plugin for Claude Code, Cursor, Codex and Grok Build: your coding agent records narrated demo videos of the app you are building.",
+            "homepage": "https://docs.tday.com/coding-agents",
+            "id": 1451881582,
+            "language": null,
+            "license": "MIT",
+            "last_commit": "2027-01-01T12:48:06Z",
+            "open_issues": 0,
+            "owner": "tday-com",
+            "repo": "tday-plugins",
+            "stars": 0,
+            "topics": [
+              "ai-video",
+              "claude-code",
+              "claude-code-marketplace",
+              "claude-code-plugin",
+              "claude-plugin",
+              "codex-plugin",
+              "cursor-plugin",
+              "demo-as-code",
+              "demo-video",
+              "developer-tools",
+              "documentation",
+              "grok-build",
+              "mcp",
+              "mcp-server",
+              "model-context-protocol",
+              "product-demo",
+              "screen-recording",
+              "video-generation",
+              "walkthrough"
+            ]
+          },
+          "title": "tday.com",
+          "first_seen": "2027-01-01T22:26:48.118Z"
         }
       ],
       "title": "Table of Repos"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T14:07:53.274Z",
+    "last_updated": "2027-01-01T22:26:48.118Z",
     "original_repository_info": {
       "archived": false,
       "description": "🎥 Curated list of outstanding terminal recording tools to enhance your CLI demonstrations and tutorials.",
@@ -403,11 +486,11 @@
       "id": 699887744,
       "language": null,
       "license": null,
-      "last_commit": "2026-05-05T12:29:47Z",
-      "open_issues": 3,
+      "last_commit": "2026-12-16T14:06:46Z",
+      "open_issues": 2,
       "owner": "orangekame3",
       "repo": "awesome-terminal-recorder",
-      "stars": 264,
+      "stars": 265,
       "topics": [
         "awesome",
         "awesome-list",
@@ -415,7 +498,7 @@
         "terminal"
       ]
     },
-    "original_repository_sha": "a2adf6fbd65bc3772977e1de6f58735b99e64130",
+    "original_repository_sha": "2bbbab98825f50a86005494c6507e7b8e3a1d320",
     "enhanced_repository": "enhansome/enhansome-terminal-recorder",
     "enhanced_repository_description": null,
     "title": "🎥 Awesome Terminal Recorder 📼 with stars"
